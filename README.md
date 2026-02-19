@@ -1,4 +1,4 @@
-# 🔖 Smart Bookmark Keeper
+# 🔖 Smart Bookmark app
 
 A private, real-time bookmark manager built with **Next.js 15**,
 **Supabase**, and **Tailwind CSS**.
